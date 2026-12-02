@@ -8,7 +8,7 @@ Step 2 of sixteen in the [Family Zoo](https://github.com/Johnesco/familyzoo) tut
 
 - `south to the Main Path` — an exit is a property of the room
 - Exits are declared one way; Chord wires the return trip
-- `aka path, gravel path` for synonyms the parser accepts
+- `create the Main Path aka path, gravel path` for synonyms the parser accepts
 - Room descriptions that tell the player where the exits go
 
 ## The source
